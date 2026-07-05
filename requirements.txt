@@ -1,0 +1,7 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pymongo>=4.6.2
+ollama>=0.4.0
+chromadb>=0.5.3
+faster-whisper>=1.0.3
+python-multipart>=0.0.9
